@@ -1,0 +1,8 @@
+# Ignorar carpetas temporales
+__pycache__/
+.ipynb_checkpoints/
+
+# Ignorar archivos generados
+*.log
+*.tmp
+*.zip

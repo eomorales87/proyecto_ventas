@@ -1,0 +1,18 @@
+Reporte de Ventas
+
+Total por Categoría:
+Accesorios: $260.00
+Electrónica: $2299.97
+
+Productos con ventas superiores a $200:
+Laptop - $1799.98
+Tablet - $299.99
+Monitor - $300.00
+
+Promedio de Ventas por Día:
+2024-01-15: $467.48
+2024-01-16: $217.50
+2024-01-17: $300.00
+
+Producto Más Vendido:
+Mouse con 5 unidades
